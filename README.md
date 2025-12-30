@@ -71,7 +71,7 @@ Before you begin, ensure you have the following installed:
 1. **Clone or Download the Repository**
    ```bash
    cd C:\xampp\htdocs
-   git clone https://github.com/k-mohan-7/coffe_shop.git coffee_shop
+   git clone https://github.com/AishwaryaMalligunta04/coffe_shop.git coffee_shop
    ```
    
    Or download and extract the ZIP file to `C:\xampp\htdocs\coffee_shop`
@@ -312,7 +312,7 @@ This project is open source and available for educational purposes.
 
 ## 👨‍💻 Developer
 
-**K Mohan**
+**Aishwarya Malligunta**
 - GitHub: [@AishwaryaMalligunta04](https://github.com/AishwaryaMalligunta04)
 
 ---
@@ -329,6 +329,6 @@ This project is open source and available for educational purposes.
 
 ### ⭐ Star this repository if you found it helpful!
 
-**Made with ❤️ and ☕ by K Mohan**
+**Made with ❤️ and ☕ by Aishwarya Malligunta**
 
 </div>
