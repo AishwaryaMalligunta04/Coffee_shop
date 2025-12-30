@@ -313,7 +313,7 @@ This project is open source and available for educational purposes.
 ## 👨‍💻 Developer
 
 **K Mohan**
-- GitHub: [@k-mohan-7](https://github.com/k-mohan-7)
+- GitHub: [@AishwaryaMalligunta04](https://github.com/AishwaryaMalligunta04)
 
 ---
 
